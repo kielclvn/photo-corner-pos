@@ -1,0 +1,115 @@
+/* 🍟 Photo Corner POS — Tablet-Optimized, Potato Corner-Inspired */
+
+body {
+  font-family: 'Poppins', sans-serif;
+  padding: 20px;
+  background-color: #fefae0;
+  color: #333;
+  max-width: 800px;
+  margin: auto;
+}
+
+h1 {
+  color: #78C000;
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.section {
+  margin-bottom: 24px;
+  padding: 16px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+input, select {
+  font-size: 18px;
+  padding: 12px 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  margin: 6px;
+  padding: 14px 24px;
+  font-size: 18px;
+  font-weight: bold;
+  background-color: #FFC107;
+  border: none;
+  border-radius: 10px;
+  color: #333;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  min-width: 100px;
+}
+
+button:hover {
+  background-color: #FFDA44;
+}
+
+button.active {
+  background-color: #FFDA44;
+  box-shadow: 0 0 0 2px #78C000 inset;
+}
+
+.total {
+  font-size: 28px;
+  font-weight: bold;
+  color: #007b00;
+  padding: 12px 0;
+  text-align: center;
+}
+
+#receiptPreview {
+  background-color: #f9f9f9;
+  border: 1px dashed #ccc;
+  padding: 16px;
+  border-radius: 8px;
+  font-family: monospace;
+  white-space: pre-line;
+  font-size: 16px;
+}
+
+#submitStatus {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #007b00;
+  text-align: center;
+  font-size: 18px;
+}
+
+input.error, select.error {
+  border: 2px solid red;
+  background-color: #ffe6e6;
+}
+
+/* Responsive tweaks for smaller tablets */
+@media (max-width: 600px) {
+  button {
+    width: 100%;
+    margin: 8px 0;
+  }
+
+  .section {
+    padding: 12px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .total {
+    font-size: 24px;
+  }
+}

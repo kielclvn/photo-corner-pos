@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Photo Corner POS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📸 Photo Corner POS</h1>
+
+  <div class="section">
+  <label>Buyer Name:</label><br>
+  <input type="text" id="buyerName" placeholder="Enter buyer's name">
+</div>
+
+<div class="section">
+  <label>Buyer Section:</label><br>
+  <input type="text" id="buyerSection" placeholder="Enter buyer's section">
+</div>
+
+  <div class="section">
+  <label>Officer Name:</label><br>
+  <input type="text" id="officerName" placeholder="Enter your name">
+</div>
+
+  <div class="section">
+    <label>Strip Type:</label><br>
+    <button onclick="selectStrip('4P')">4P</button>
+    <button onclick="selectStrip('6P')">6P</button>
+    <button onclick="selectStrip('4V')">4V</button>
+    <button onclick="selectStrip('6V')">6V</button>
+  </div>
+
+  <div class="section">
+    <label>Digital Add-on:</label><br>
+    <button onclick="selectAddOn('RAW')">RAW</button>
+    <button onclick="selectAddOn('TEMP')">TEMP</button>
+    <button onclick="selectAddOn('BOTH')">BOTH</button>
+  </div>
+
+  <div class="section">
+    <label>Keychain:</label><br>
+    <button onclick="toggleKC()">KC</button>
+  </div>
+
+  <div class="section">
+    <label>Extra Heads:</label><br>
+    <select id="extraHeads" onchange="updateTotal()">
+      <option value="0">None</option>
+      <option value="5">EH1</option>
+      <option value="10">EH2</option>
+      <option value="15">EH3</option>
+      <option value="20">EH4</option>
+      <option value="25">EH5</option>
+      <option value="30">EH6</option>
+      <option value="35">EH7</option>
+      <option value="40">EH8</option>
+      <option value="45">EH9</option>
+      <option value="50">EH10</option>
+    </select>
+  </div>
+
+  <div class="section total" id="totalDisplay">Total: ₱0.00</div>
+
+  <div class="section">
+  <h3>🧾 Receipt Preview</h3>
+  <div id="receiptPreview" style="white-space: pre-line; font-family: monospace;"></div>
+</div>
+
+  <div class="section">
+  <button onclick="submitOrder()">Submit Order</button>
+  <div id="submitStatus"></div>
+</div>
+
+<div class="section">
+  <button onclick="resetForm()">Reset</button>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
